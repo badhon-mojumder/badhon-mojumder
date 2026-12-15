@@ -1,16 +1,18 @@
 ![I am badhon-mojumder](https://github.com/badhon-mojumder/badhon-mojumder/blob/main/code.png?raw=true)
 
 <h1 align="center">Hi 👋, I'm Badhon Mojumder</h1>
-<h3 align="center">Programmer | Flutter Developer | AI Automation Expert | Problem Solver | Speed Learner</h3>
+<h3 align="center">Programmer | Flutter Developer | Problem Solver | Speed Learner</h3>
 <h4 align="center">B.Sc in Competer Science And Engineering at North Western University</h4>
 
 <div align="center">
 
 ![Profile views](https://komarev.com/ghpvc/?username=badhon-mojumder&color=red)
 
- Flutter Skills: C / C++ / Dart / Flutter / Block / ProVider / GetX / Firebase / REST APIs / Clean Architecture 
+Skills: Dart / C / C++ / Flutter / Provider / Responsive UI / Firebase / SQLite / REST API Integration / SharedPreferences / Cross-Platform Development
 
- Automation Skills: Make / Zapier / n8n / Langflow / LangChain / Lovable / Webhooks / APIs / OpenAI Tools
+Tools: Android Studio, VS Code, Git, GitHub, Postman
+Core Concepts: OOP, Asynchronous Programming
+Soft Skills: Communication, Time Management, Quick Learning
 
 </div>
 
