@@ -98,22 +98,25 @@ Skills: Dart / C / C++ / Flutter / Provider / Responsive UI / Firebase / SQLite 
 </p>
 
 <a> 
-    <p align="center">
-  <a href="https://github.com/badhon-mojumder">
-    <img height="180" src="https://github-readme-stats.vercel.app/api?username=badhon-mojumder&show_icons=true&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866" />
-  </a>
-  <a href="https://github.com/badhon-mojumder">
-    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=badhon-mojumder&layout=compact&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866" />
-  </a>
-</p>
+  <table>
+<tr>
+<td width="50%" align="center">
+<a href="https://github.com/badhon-mojumder">
+<img src="https://github-readme-stats.vercel.app/api?username=badhon-mojumder&show_icons=true&count_private=true&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866&card_width=495&card_height=195" width="100%" height="195" />
+</a>
+</td>
+<td width="50%" align="center">
+<a href="https://github.com/badhon-mojumder">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=badhon-mojumder&layout=compact&langs_count=8&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&card_width=495&card_height=195" width="100%" height="195" />
+</a>
+</td>
+</tr>
+</table>
   <br/>
 </a>
 
-![Badhon's Graph](https://github-readme-activity-graph.vercel.app/graph?username=badhon-mojumder&custom_title=Badhon's%20GitHub%20Activity%20Graph&bg_color=0D1117&color=7F3FBF&line=7F3FBF&point=7F3FBF&area_color=FFFFFF&title_color=FFFFFF&area=true)
+![Badhon's Graph](https://gitshine.com/graph?username=badhon-mojumder&custom_title=Badhon's%20GitHub%20Activity%20Graph&bg_color=0D1117&color=7F3FBF&line=7F3FBF&point=7F3FBF&area_color=FFFFFF&title_color=FFFFFF&area=true&height=250)
 <br/>
-
-<br/>
-
 ## Connect with me
 
 <div align="center">
