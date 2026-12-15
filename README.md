@@ -24,7 +24,7 @@ Skills: Dart / C / C++ / Flutter / Provider / Responsive UI / Firebase / SQLite 
 
 - 👨‍💻 All of my projects are available at [https://github.com/badhon-mojumder](https://github.com/badhon-mojumder)
 
-- 💬 Ask me about ** Flutter and AI Automation **
+- 💬 Ask me about **Mobile Application Development**
 
 - 📫 How to reach me **badhonmojumder.cse@gmail.com**
 
@@ -35,10 +35,7 @@ Skills: Dart / C / C++ / Flutter / Provider / Responsive UI / Firebase / SQLite 
     <td><a href="https://www.facebook.com/badhonmojumder.cse?mibextid=ZbWKwL" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="Badhon Mojumder" height="30" width="40" /></a></td>
     <td><a href="https://www.x.com/badhonmojumder0" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="tutul181" height="30" width="40" /></a></td>
     <td><a href="https://www.linkedin.com/in/badhon-mojumder-2b952a382/" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="badhon-mojumder" height="30" width="40" /></a></td>
-    <td><a href="https://codepen.io/badhon-mojumder" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="badhon-mojumder" height="30" width="40" /></a></td>
     <td><a href="https://www.instagram.com/badhon_mojumder/" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="tutul_181" height="30" width="40" /></a></td>
-    <td><a href="https://dribbble.com/badhonmojumder-cse" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/dribbble.svg" alt="badhon-mojumder" height="30" width="40" /></a></td>
-    <td><a href="https://www.behance.net/badhonmojumder" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/behance.svg" alt="badhon-mojumder" height="30" width="40" /></a></td>
   </tr>
 </table>
 <br clear="both"> 
