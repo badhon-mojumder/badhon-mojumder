@@ -8,13 +8,14 @@
 
 ![Profile views](https://komarev.com/ghpvc/?username=badhon-mojumder&color=red)
 
-    Skills: Dart / C / C++ / Flutter / Provider / Responsive UI / Firebase / SQLite / REST API Integration / SharedPreferences / Cross-Platform Development
-
+Skills: Dart / C / C++ / Flutter / Provider / Responsive UI / Firebase / SQLite / REST API Integration / SharedPreferences / Cross-Platform Development
+<div align="start">
 **Tools:** Android Studio / VS Code / Git / GitHub / Postman
 
 **Core Concepts:** OOP / Asynchronous Programming
 
 **Soft Skills:** Communication / Time Management / Quick Learning
+</div>
 
 </div>
 
