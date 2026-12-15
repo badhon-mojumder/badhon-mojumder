@@ -42,7 +42,6 @@ Skills: Dart / C / C++ / Flutter / Provider / Responsive UI / Firebase / SQLite 
 
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Cross-Platform](https://img.shields.io/badge/Cross--Platform-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)
 ![Provider](https://img.shields.io/badge/Provider-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
@@ -54,9 +53,6 @@ Skills: Dart / C / C++ / Flutter / Provider / Responsive UI / Firebase / SQLite 
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![OOP](https://img.shields.io/badge/OOP-6A5ACD?style=for-the-badge)
 ![Asynchronous Programming](https://img.shields.io/badge/Asynchronous_Programming-7952B3?style=for-the-badge)
-![Communication](https://img.shields.io/badge/Communication-2196F3?style=for-the-badge)
-![Time Management](https://img.shields.io/badge/Time_Management-607D8B?style=for-the-badge)
-![Quick Learning](https://img.shields.io/badge/Quick_Learning-4CAF50?style=for-the-badge)
 
 <br/>
 
@@ -92,10 +88,6 @@ Skills: Dart / C / C++ / Flutter / Provider / Responsive UI / Firebase / SQLite 
 <p align="left">
   <a href="https://github.com/badhon-mojumder?tab=repositories" target="_blank"><img alt="All Repositories" title="All Repositories" src="https://img.shields.io/badge/-All%20Repos-2962FF?style=for-the-badge&logo=koding&logoColor=white"/></a>
 </p>
-
-<br/>
-<hr/>
-<br/>
 
 ## Github Status -
 
