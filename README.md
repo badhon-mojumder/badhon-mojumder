@@ -1,7 +1,7 @@
 ![I am badhon-mojumder](https://github.com/badhon-mojumder/badhon-mojumder/blob/main/code.png?raw=true)
 
 <h1 align="center">Hi 👋, I'm Badhon Mojumder</h1>
-<h3 align="center">Programmer | Flutter Developer | Problem Solver | Speed Learner</h3>
+<h3 align="center">Flutter Developer | Dart | Firebase | REST API | Mobile App Development | Speed Learner</h3>
 <h4 align="center">B.Sc in Competer Science And Engineering at North Western University</h4>
 
 <div align="center">
@@ -17,8 +17,6 @@ Skills: Dart / C / C++ / Flutter / Provider / Responsive UI / Firebase / SQLite 
 **Soft Skills:** Communication / Time Management / Quick Learning
 
 </div>
-
-- 🔭 I’m currently learning Flutter App Development
 
 - 🌱 I’m currently learning Firebase
 
@@ -42,26 +40,23 @@ Skills: Dart / C / C++ / Flutter / Provider / Responsive UI / Firebase / SQLite 
 
 ## Use To Code
 
-![Dart](https://img.shields.io/badge/Dart-F0DB4F?style=for-the-badge&labelColor=black&logo=dart&logoColor=F0DB4F)
-![Flutter](https://img.shields.io/badge/Flutter-007acc?style=for-the-badge&labelColor=black&logo=flutter&logoColor=007acc)
-![Material 3](https://img.shields.io/badge/-Material_3-61DBFB?style=for-the-badge&labelColor=black&logo=material_3&logoColor=61DBFB)
-![Block](https://img.shields.io/badge/block-000000?style=for-the-badge&logo=block&logoColor=white)
-![Provider](https://img.shields.io/badge/Provider-3C873A?style=for-the-badge&labelColor=black&logo=provider&logoColor=3C873A)
-![GetX](https://img.shields.io/badge/GetX-000000?style=for-the-badge&logo=getx&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-4EA94B?style=for-the-badge&logo=firebase&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-E34F26?style=for-the-badge&logo=rest_apis&logoColor=white)
-![MVC](https://img.shields.io/badge/mvc-1572B6?style=for-the-badge&logo=mvc&logoColor=white)
-![SASS Badge](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-092749?style=for-the-badge&logo=n8n&logoColor=06B6D4&labelColor=000000)
-![Zapier](https://img.shields.io/badge/Zapier-563D7C?style=for-the-badge&logo=zapier&logoColor=white)
-![Langflow](https://img.shields.io/badge/Langflow-593D88?style=for-the-badge&logo=langflow&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-593D88?style=for-the-badge&logo=langchain&logoColor=white)
-![Lovable](https://img.shields.io/badge/Lovable-593D88?style=for-the-badge&logo=lovable&logoColor=white)
-![Webhooks](https://img.shields.io/badge/Webhooks-593D88?style=for-the-badge&logo=webhooks&logoColor=white)
-![OpenAI Tools](https://img.shields.io/badge/OpenAI_Tools-593D88?style=for-the-badge&logo=openai_tools&logoColor=white)
-![Android Studio](https://img.shields.io/badge/-Android_Studio-FF4154?style=for-the-badge&logo=android_studio&logoColor=white)
-![VSCode](https://img.shields.io/badge/Visual_Studio-0078d7?style=for-the-badge&logo=visual%20studio&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Cross-Platform](https://img.shields.io/badge/Cross--Platform-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)
+![Provider](https://img.shields.io/badge/Provider-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-009688?style=for-the-badge&logo=postman&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![OOP](https://img.shields.io/badge/OOP-6A5ACD?style=for-the-badge)
+![Asynchronous Programming](https://img.shields.io/badge/Asynchronous_Programming-7952B3?style=for-the-badge)
+![Communication](https://img.shields.io/badge/Communication-2196F3?style=for-the-badge)
+![Time Management](https://img.shields.io/badge/Time_Management-607D8B?style=for-the-badge)
+![Quick Learning](https://img.shields.io/badge/Quick_Learning-4CAF50?style=for-the-badge)
 
 <br/>
 
