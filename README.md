@@ -8,7 +8,7 @@
 
 ![Profile views](https://komarev.com/ghpvc/?username=badhon-mojumder&color=red)
 
-Skills: Dart / C / C++ / Flutter / Provider / Responsive UI / Firebase / SQLite / REST API Integration / SharedPreferences / Cross-Platform Development
+Skills: Dart / C / C++ / Flutter / Provider / Responsive UI / Firebase / SQLite / REST API Integration / Cross-Platform Development
 
 **Tools:** Android Studio / VS Code / Git / GitHub / Postman
 
@@ -60,12 +60,15 @@ Skills: Dart / C / C++ / Flutter / Provider / Responsive UI / Firebase / SQLite 
 
 <br/>
 
-## Best Repo -
+## Best Repositories -
 
-[![Java Projects](https://github-readme-stats.vercel.app/api/pin/?username=badhon-mojumder&repo=Java-Project&border_color=7F3FBF&bg_color=0D1117&title_color=C9D1D9&text_color=8B949E&icon_color=7F3FBF)](https://github.com/badhon-mojumder/Java-Project)
-[![100+ C Problems](https://github-readme-stats.vercel.app/api/pin/?username=badhon-mojumder&repo=100_plus_C_Problems&border_color=7F3FBF&bg_color=0D1117&title_color=C9D1D9&text_color=8B949E&icon_color=7F3FBF)](https://github.com/badhon-mojumder/100_plus_C_Problems)
-[![Front End Projects](https://github-readme-stats.vercel.app/api/pin/?username=badhon-mojumder&repo=front_end_projects&border_color=7F3FBF&bg_color=0D1117&title_color=C9D1D9&text_color=8B949E&icon_color=7F3FBF)](https://github.com/badhon-mojumder/front_end_projects)
-[![Weblitical](https://github-readme-stats.vercel.app/api/pin/?username=badhon-mojumder&repo=weblitical&border_color=7F3FBF&bg_color=0D1117&title_color=C9D1D9&text_color=8B949E&icon_color=7F3FBF)](https://github.com/badhon-mojumder/weblitical)
+[![Task Manager](https://github-readme-stats.vercel.app/api/pin/?username=badhon-mojumder&repo=Task-Manager&border_color=7F3FBF&bg_color=0D1117&title_color=C9D1D9&text_color=8B949E&icon_color=7F3FBF)](https://github.com/badhon-mojumder/Task-Manager)
+
+[![Crafty Bay](https://github-readme-stats.vercel.app/api/pin/?username=badhon-mojumder&repo=e-commerce_app_crafty_bay&border_color=7F3FBF&bg_color=0D1117&title_color=C9D1D9&text_color=8B949E&icon_color=7F3FBF)](https://github.com/badhon-mojumder/e-commerce_app_crafty_bay)
+
+[![Contact Management](https://github-readme-stats.vercel.app/api/pin/?username=badhon-mojumder&repo=contact-management&border_color=7F3FBF&bg_color=0D1117&title_color=C9D1D9&text_color=8B949E&icon_color=7F3FBF)](https://github.com/badhon-mojumder/contact-management)
+
+[![Google Maps Location Tracker](https://github-readme-stats.vercel.app/api/pin/?username=badhon-mojumder&repo=google_maps_location_tracker&border_color=7F3FBF&bg_color=0D1117&title_color=C9D1D9&text_color=8B949E&icon_color=7F3FBF)](https://github.com/badhon-mojumder/google_maps_location_tracker)
 
 <p align="left">
   <a href="https://github.com/badhon-mojumder?tab=repositories" target="_blank"><img alt="All Repositories" title="All Repositories" src="https://img.shields.io/badge/-All%20Repos-2962FF?style=for-the-badge&logo=koding&logoColor=white"/></a>
